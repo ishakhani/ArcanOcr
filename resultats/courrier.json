@@ -1,0 +1,15 @@
+{
+    "type_document": "courrier",
+    "expediteur": "SARL TECHNO-SERVICES",
+    "destinataire": null,
+    "reference": "16/00-1234567",
+    "date_document": "2026-12-20",
+    "objet": null,
+    "score_ocr_moyen": null,
+    "statut_extraction": "a_verifier",
+    "erreurs": [
+        "Champ obligatoire absent ou invalide : destinataire",
+        "Champ obligatoire absent ou invalide : objet"
+    ],
+    "avertissements": []
+}

@@ -1,0 +1,46 @@
+
+--- PAGE 1 ---
+Methode : PyMuPDF
+FACTURE
+SARL TECHNO-SERVICES
+Zone d'activités, Lot 24
+16012 Rouiba, Alger
+RC : 16/00-1234567 B 21
+NIF : 001216123456789
+NIS : 001216010012345
+Art. imp. : 16012345678
+Facture N° 2026/0458
+Date : 20/12/2026
+Échéance : 20/01/2027
+Mode de paiement : Virement
+Client :
+Ste ALPHA DISTRIBUTION
+Cité 5 Juillet, Bab Ezzouar
+NIF : 000916987654321
+Désignation
+Qté
+P.U. HT (DA)
+Total HT (DA)
+Ordinateur portable 15,6"
+2
+85 000,00
+170 000,00
+Imprimante laser multifonction
+1
+32 000,00
+32 000,00
+Installation et configuration
+1
+10 000,00
+10 000,00
+Total HT
+212 000,00 DA
+TVA 19 %
+40 280,00 DA
+Total TTC
+252 280,00 DA
+Arrêtée la présente facture à la somme de : deux cent cinquante-deux mille cent vingt-huit
+dinars algériens et 0 centime (TTC).
+Coordonnées bancaires : Banque XYZ, RIB 000 00000 0000000000 00
+Cachet et signature
+
